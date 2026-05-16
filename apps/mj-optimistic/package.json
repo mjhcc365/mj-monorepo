@@ -1,0 +1,25 @@
+{
+  "name": "mj-optimistic",
+  "private": true,
+  "scripts": {
+    "dev": "NODE_OPTIONS=--openssl-legacy-provider umi dev",
+    "build": "NODE_OPTIONS=--openssl-legacy-provider umi build",
+    "postinstall": "umi generate tmp",
+    "predev": "pnpm --filter @mjhcchbs/mj-ui build",
+    "prebuild": "pnpm --filter @mjhcchbs/mj-ui build"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^5.5.0",
+    "@mjhcchbs/mj-ui": "workspace:*",
+    "antd": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "umi": "catalog:"
+  },
+  "devDependencies": {
+    "@types/react": "^17.0.80",
+    "@types/react-dom": "^17.0.25",
+    "@umijs/preset-react": "^1.8.32",
+    "typescript": "catalog:"
+  }
+}
